@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Project Maintenance Mode**
+> This repository is currently in maintenance mode. Active feature development has paused, and we will only be issuing critical bug fixes and security patches.
+
 # Spring Session Caffeine [![GitHub Workflow Status (branch)](https://img.shields.io/github/actions/workflow/status/gotson/spring-session-caffeine/test.yml?branch=master)](https://github.com/gotson/spring-session-caffeine/actions/workflows/test.yml)
 
 Provides a `SessionRepository` implementation backed by a [Caffeine](https://github.com/ben-manes/caffeine) cache.
